@@ -1,0 +1,21 @@
+{
+  "name": "Lead Sniper Workflow",
+  "nodes": [
+    {
+      "name": "GitHub Trigger",
+      "type": "n8n-nodes-base.httpRequest"
+    },
+    {
+      "name": "Filter High Value",
+      "type": "n8n-nodes-base.if"
+    },
+    {
+      "name": "AI Pitch",
+      "type": "n8n-nodes-base.openai"
+    },
+    {
+      "name": "Send to Slack",
+      "type": "n8n-nodes-base.slack"
+    }
+  ]
+}
